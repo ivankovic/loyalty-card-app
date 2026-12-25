@@ -26,7 +26,7 @@
 # Both build images are pinned by digest, which dependabot moves.
 
 # The web app. Only its runtime dependencies are installed: the bundler is Bun itself.
-FROM docker.io/oven/bun:1.4.4-alpine@sha256:4cf82f5686b196504fe119db3fcd9185b191f82ece82c40680e597228ec6070a AS web
+FROM docker.io/oven/bun:1.5.0-alpine@sha256:7e147893b5d516a55e86dddb9e2613c9ff255533f43d88ae870f5fc86e897645 AS web
 WORKDIR /src/web
 COPY web/package.json web/bun.lock ./
 RUN bun install --frozen-lockfile --production --ignore-scripts
